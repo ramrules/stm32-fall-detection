@@ -1,0 +1,14 @@
+# PlatformIO build output — never commit these
+.pio/
+.pioenvs/
+.piolibdeps/
+ 
+# VS Code local settings
+.vscode/
+ 
+# macOS
+.DS_Store
+ 
+# Windows
+Thumbs.db
+desktop.ini
